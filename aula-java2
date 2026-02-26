@@ -1,0 +1,12 @@
+public class ContaCorrente {
+    public static void main(String[] args) {
+
+        int idade = 20;
+        double saldo = 30.00;
+        String nome = "Geovanne";
+
+        System.out.println(idade);
+        System.out.println(saldo);
+        System.out.println(nome);
+    }
+}
