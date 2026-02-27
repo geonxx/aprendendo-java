@@ -1,0 +1,24 @@
+public class ContaCorrente{
+
+String nome;
+int numero;
+double saldo;
+int agencia;
+
+public static void main(String[] args){
+
+ContaCorrente conta1 = new ContaCorrente();
+
+conta1.nome = "Geovanne";
+conta1.numero = 12345;
+conta1.saldo = 10.000;
+conta1.agencia = 54321;
+
+System.out.println(conta1.nome);
+System.out.println(conta1.numero);
+System.out.println(conta1.saldo);
+System.out.println(conta1.agencia);
+
+
+   }
+ }
